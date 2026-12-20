@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test'
-import users from '../src/data/users.json'
+import { getJSONData } from '../../src/utils/read_json_util'
+
+const users = getJSONData('src/data/users.json')
 
 for (const user of users) {
 
